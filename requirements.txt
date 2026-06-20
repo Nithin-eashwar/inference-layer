@@ -1,0 +1,12 @@
+SQLALchemy
+fastapi[standard]
+redisvl
+sentence-transformers
+psycopg2-binary
+tiktoken
+google-generativeai
+openai
+anthropic
+httpx
+tenacity
+redis[hiredis]
